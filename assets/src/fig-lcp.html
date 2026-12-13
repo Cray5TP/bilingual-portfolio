@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:640px;height:400px;padding:26px 30px}
+h3{font:600 17px Inter;margin:0 0 4px}.sub{font:400 12.5px Inter;color:var(--text-secondary);margin-bottom:24px}
+.row{display:grid;grid-template-columns:96px 1fr 110px;gap:10px;align-items:center;margin-bottom:36px;font:500 12px 'JetBrains Mono';color:var(--text-secondary)}
+.bar{height:20px;border-radius:4px;background:var(--fable)}.row b{color:var(--text-primary);font-weight:500}.row small{display:block;font:400 10.5px 'JetBrains Mono';color:var(--text-tertiary)}
+</style></head><body><div class="frame"><h3>Largest Contentful Paint</h3><div class="sub" id="s"></div><div id="c"></div></div>
+<script>/*DATA*/
+const L=DATA.lighthouse,P=['en home','en work','en project','ko home'],mx=Math.max(...P.map(p=>L[p].lcp_ms))*1.1;
+document.getElementById('s').textContent='simulated mobile throttling (Lighthouse default), median of 3 runs, ms';
+document.getElementById('c').innerHTML=P.map(p=>`<div class="row"><span>${p}</span><div class="bar" style="width:${L[p].lcp_ms/mx*100}%"></div><b>${L[p].lcp_ms} ms<small>CLS ${L[p].cls} · TBT ${L[p].tbt_ms} ms</small></b></div>`).join('');
+</script></body></html>

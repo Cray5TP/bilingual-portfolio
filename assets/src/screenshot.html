@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:1280px;height:720px;padding:36px 44px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.frame>*{position:relative}
+.win{display:flex;flex-direction:column;overflow:hidden;height:600px}
+.bar{height:34px;display:flex;align-items:center;gap:7px;padding:0 12px;border-bottom:1px solid var(--line);flex:none}
+.bar i{width:11px;height:11px;border-radius:50%;background:#3a3a3a}
+.bar span{margin-left:8px;font:500 11.5px 'JetBrains Mono';color:var(--text-tertiary)}
+.win img{width:100%;display:block;object-position:top;object-fit:cover;flex:1;min-height:0}
+.cap{font:500 14px 'JetBrains Mono';color:var(--text-secondary);margin-top:12px;display:flex;align-items:center;gap:8px}
+.cap b{color:var(--text-primary);font-weight:500}
+</style></head><body><div class="frame">
+<div><div class="card win"><div class="bar"><i></i><i></i><i></i><span>/</span></div><img src="shots/en-home.png"></div><div class="cap"><span class="dot" style="background:var(--opus)"></span><b>EN</b> default language, site root</div></div>
+<div><div class="card win"><div class="bar"><i></i><i></i><i></i><span>/ko/</span></div><img src="shots/ko-home.png"></div><div class="cap"><span class="dot" style="background:var(--sonnet)"></span><b>KO</b> same page, same data, /ko/</div></div>
+</div></body></html>

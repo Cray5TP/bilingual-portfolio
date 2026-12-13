@@ -1,0 +1,98 @@
+{
+  "disclosure": {
+    "en": "Sample content: the person, projects and images on this site are fictional. The pictures are drawn by tools/make_samples.py.",
+    "ko": "예시 콘텐츠입니다. 이 사이트의 인물·프로젝트·이미지는 모두 가상이며, 그림은 tools/make_samples.py가 그렸어요."
+  },
+  "items": [
+    {
+      "id": "tidewater-dashboard", "cat": "web", "featured": true, "focus": [0.5, 0.4],
+      "full": "images/tidewater-dashboard.png",
+      "gallery": ["images/tidewater-dashboard-g1.png", "images/tidewater-dashboard-g2.png"],
+      "title": {"en": "Tidewater Harbour Dashboard", "ko": "타이드워터 항만 대시보드"},
+      "sub": {"en": "Live tide and traffic view", "ko": "실시간 조수·선박 현황"},
+      "desc": {"en": "A single-screen dashboard for a fictional harbour authority. Tide height, vessel counts and berth status are readable at a glance from across a control room.", "ko": "가상의 항만청을 위한 한 화면짜리 대시보드예요. 조수 높이, 선박 수, 선석 상태를 관제실 반대편에서도 한눈에 읽을 수 있게 했어요."},
+      "role": {"en": "Design and front-end", "ko": "디자인·프런트엔드"},
+      "format": {"en": "Web app, 1920 x 1080", "ko": "웹 앱, 1920 x 1080"},
+      "year": "2026",
+      "tags": ["dashboard", "data", "web"]
+    },
+    {
+      "id": "oriel-identity", "cat": "brand", "focus": [0.5, 0.4],
+      "full": "images/oriel-identity.png",
+      "title": {"en": "Oriel Tea Co. Identity", "ko": "오리엘 티 컴퍼니 아이덴티티"},
+      "sub": {"en": "Logo mark and palette", "ko": "로고 마크와 팔레트"},
+      "desc": {"en": "A rising-sun mark built from four concentric arcs, with a five-colour palette that works on paper and on screen.", "ko": "동심 호 네 개로 만든 떠오르는 해 모양 마크와, 종이와 화면 모두에서 잘 맞는 5색 팔레트예요."},
+      "role": {"en": "Identity design", "ko": "아이덴티티 디자인"},
+      "format": {"en": "Vector logo, brand sheet", "ko": "벡터 로고, 브랜드 시트"},
+      "year": "2025",
+      "tags": ["logo", "palette", "branding"]
+    },
+    {
+      "id": "kestrel-poster", "cat": "print", "focus": [0.5, 0.35],
+      "full": "images/kestrel-poster.png",
+      "title": {"en": "Kestrel Night Market Poster", "ko": "케스트럴 야시장 포스터"},
+      "sub": {"en": "A2 event poster", "ko": "A2 행사 포스터"},
+      "desc": {"en": "A dusk skyline under a striped sun for a fictional street night market. Two inks plus a gradient, laid out to read from ten metres.", "ko": "가상의 거리 야시장을 위한 포스터예요. 줄무늬 해 아래 저녁 도시 윤곽을 그렸고, 잉크 두 가지와 그러데이션으로 10미터 밖에서도 읽히게 짰어요."},
+      "role": {"en": "Poster design", "ko": "포스터 디자인"},
+      "format": {"en": "A2 print, PDF/X", "ko": "A2 인쇄, PDF/X"},
+      "year": "2025",
+      "tags": ["poster", "print", "gradient"]
+    },
+    {
+      "id": "fernwood-pattern", "cat": "illustration", "focus": [0.5, 0.5],
+      "full": "images/fernwood-pattern.png",
+      "title": {"en": "Fernwood Pattern Series", "ko": "펀우드 패턴 시리즈"},
+      "sub": {"en": "Repeating leaf tile", "ko": "반복되는 잎 타일"},
+      "desc": {"en": "A seamless leaf pattern generated from one radial frond, rotated and offset on a half-step grid. Five greens, no outlines.", "ko": "방사형 잎 하나를 회전하고 반 칸씩 어긋나게 깔아 만든 이음새 없는 패턴이에요. 초록 다섯 가지, 윤곽선은 없어요."},
+      "role": {"en": "Illustration", "ko": "일러스트레이션"},
+      "format": {"en": "Seamless tile, SVG and PNG", "ko": "이음새 없는 타일, SVG·PNG"},
+      "year": "2024",
+      "tags": ["pattern", "botanical", "tile"]
+    },
+    {
+      "id": "harbor-map", "cat": "data", "focus": [0.5, 0.3],
+      "full": "images/harbor-map.png",
+      "title": {"en": "Harbour Route Map", "ko": "항로 지도"},
+      "sub": {"en": "Network diagram", "ko": "네트워크 다이어그램"},
+      "desc": {"en": "Fourteen ports joined to their two nearest neighbours, drawn over a soft coastline. The map stays readable when printed in greyscale.", "ko": "항구 14곳을 가장 가까운 두 곳과 잇고, 부드러운 해안선 위에 그렸어요. 흑백으로 인쇄해도 읽히는 지도예요."},
+      "role": {"en": "Data visualisation", "ko": "데이터 시각화"},
+      "format": {"en": "Static figure, 1600 x 1000", "ko": "정적 그림, 1600 x 1000"},
+      "year": "2026",
+      "tags": ["map", "network", "figure"]
+    },
+    {
+      "id": "lumen-app", "cat": "web", "focus": [0.5, 0.5],
+      "full": "images/lumen-app.png",
+      "title": {"en": "Lumen Reading App", "ko": "루멘 독서 앱"},
+      "sub": {"en": "Mobile interface", "ko": "모바일 인터페이스"},
+      "desc": {"en": "Two screens of a fictional reading app: a warm library list and a focused reading view with one accent colour per book.", "ko": "가상의 독서 앱 화면 두 개예요. 따뜻한 서재 목록과, 책마다 강조색 하나를 쓰는 집중 읽기 화면이에요."},
+      "role": {"en": "Interface design", "ko": "인터페이스 디자인"},
+      "format": {"en": "Mobile UI, 390 x 844", "ko": "모바일 UI, 390 x 844"},
+      "year": "2026",
+      "tags": ["mobile", "ui", "reading"]
+    },
+    {
+      "id": "paper-lanterns", "cat": "illustration", "focus": [0.5, 0.5],
+      "full": "images/paper-lanterns.png",
+      "title": {"en": "Paper Lanterns", "ko": "종이 등불"},
+      "sub": {"en": "Glow study", "ko": "빛 번짐 습작"},
+      "desc": {"en": "Eighteen lanterns on a dark gradient, with blurred copies added back to fake light bloom. A study in warm light on a cold ground.", "ko": "어두운 그러데이션 위에 등불 18개를 놓고, 흐린 복사본을 더해 빛 번짐을 흉내 냈어요. 차가운 바탕 위 따뜻한 빛을 연습한 그림이에요."},
+      "role": {"en": "Illustration", "ko": "일러스트레이션"},
+      "format": {"en": "Digital painting, 1600 x 1200", "ko": "디지털 페인팅, 1600 x 1200"},
+      "year": "2024",
+      "tags": ["light", "night", "study"]
+    },
+    {
+      "id": "almanac-cover", "cat": "print", "focus": [0.5, 0.3],
+      "full": "images/almanac-cover.png",
+      "gallery": ["images/almanac-cover-g1.png", "images/almanac-cover-g2.png", "images/almanac-cover-g3.png"],
+      "title": {"en": "Almanac Cover Set", "ko": "연감 표지 세트"},
+      "sub": {"en": "Book cover and spreads", "ko": "책 표지와 펼침면"},
+      "desc": {"en": "A moon-phase grid for a fictional yearly almanac: sixteen discs, one gold rule, nothing else. Three interior spreads reuse the same grid.", "ko": "가상의 연감을 위한 달 위상 격자예요. 원 16개와 금색 선 하나뿐이고, 속지 세 장도 같은 격자를 다시 썼어요."},
+      "role": {"en": "Cover and layout", "ko": "표지·레이아웃"},
+      "format": {"en": "Hardcover jacket, 3 spreads", "ko": "양장 표지, 펼침면 3장"},
+      "year": "2025",
+      "tags": ["book", "cover", "grid"]
+    }
+  ]
+}

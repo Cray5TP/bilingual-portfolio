@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:640px;height:400px;padding:26px 30px}
+h3{font:600 17px Inter;margin:0 0 4px}.sub{font:400 12.5px Inter;color:var(--text-secondary);margin-bottom:10px}
+.plot{position:relative;height:262px;border-left:1px solid var(--line);border-bottom:1px solid var(--line);margin:18px 96px 0 34px;display:flex;align-items:flex-end;gap:18px;padding:0 18px}
+.b{flex:1;background:var(--haiku);border-radius:4px 4px 0 0;position:relative}.b span{position:absolute;top:-20px;left:0;right:0;text-align:center;font:500 12px 'JetBrains Mono';color:var(--text-primary)}
+.b em{position:absolute;bottom:-20px;left:0;right:0;text-align:center;font:400 11px 'JetBrains Mono';color:var(--text-tertiary);font-style:normal}
+.y{position:absolute;left:-34px;font:400 10.5px 'JetBrains Mono';color:var(--text-tertiary)}
+.med{position:absolute;left:0;right:0;border-top:1px dashed var(--sonnet)}.med span{position:absolute;left:100%;margin-left:8px;top:-8px;white-space:nowrap;font:500 11px 'JetBrains Mono';color:var(--sonnet)}
+</style></head><body><div class="frame"><h3>Build time per run</h3><div class="sub" id="s"></div><div class="plot" id="c"></div></div>
+<script>/*DATA*/
+const B=DATA.build,mx=Math.ceil(Math.max(...B.all_s)*1.15);
+document.getElementById('s').textContent=`${DATA.html_pages} pages, 8 projects, 2 languages · ${B.runs} runs, cold process each`;
+let h='';[0,.5,1].forEach(f=>h+=`<div class="y" style="bottom:${f*100}%;transform:translateY(50%)">${(mx*f).toFixed(1)}</div>`);
+h+=`<div class="med" style="bottom:${B.median_s/mx*100}%"><span>median ${B.median_s} s</span></div>`;
+B.all_s.forEach((t,i)=>h+=`<div class="b" style="height:${t/mx*100}%"><span>${t}</span><em>run ${i+1}</em></div>`);
+document.getElementById('c').innerHTML=h;
+</script></body></html>

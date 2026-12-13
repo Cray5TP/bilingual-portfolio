@@ -1,0 +1,15 @@
+{
+  "brand": "Alex Kim",
+  "person_name": "Alex Kim",
+  "domain": "example.github.io",
+  "base_path": "/bilingual-portfolio",
+  "email": "alex@example.com",
+  "contact_form_url": "",
+  "job_title": "Designer and front-end developer",
+  "knows_about": ["Brand identity", "Interface design", "Data visualisation", "Print design", "Illustration"],
+  "logo": ["alex", "·kim"],
+  "links": {
+    "GitHub": "https://example.com/alexkim/github",
+    "LinkedIn": "https://example.com/alexkim/linkedin"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-14",
+  "machine": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD / Windows 11 / Python 3.12.8",
+  "build": {
+    "runs": 5,
+    "all_s": [
+      6.08,
+      4.75,
+      6.43,
+      4.36,
+      5.07
+    ],
+    "median_s": 5.07,
+    "min_s": 4.36,
+    "max_s": 6.43,
+    "phase_split": {
+      "images_s": 2.34,
+      "pages_s": 0.03
+    }
+  },
+  "site_total_kb": 1146.1,
+  "files": 63,
+  "html_pages": 24,
+  "weight": {
+    "en home": {
+      "html_bytes": 5977,
+      "total_kb": 107.8,
+      "images_kb": 92.8,
+      "text_gzip_kb": 5.2,
+      "requests": 8
+    },
+    "en work": {
+      "html_bytes": 6330,
+      "total_kb": 154.7,
+      "images_kb": 139.3,
+      "text_gzip_kb": 5.0,
+      "requests": 11
+    },
+    "en project": {
+      "html_bytes": 4507,
+      "total_kb": 42.9,
+      "images_kb": 29.3,
+      "text_gzip_kb": 4.8,
+      "requests": 4
+    },
+    "ko home": {
+      "html_bytes": 6349,
+      "total_kb": 108.2,
+      "images_kb": 92.8,
+      "text_gzip_kb": 5.6,
+      "requests": 8
+    },
+    "ko project": {
+      "html_bytes": 5912,
+      "total_kb": 47.3,
+      "images_kb": 32.3,
+      "text_gzip_kb": 5.5,
+      "requests": 6
+    }
+  },
+  "lighthouse": {
+    "_lighthouse": "13.8.0",
+    "_chrome": "156.0.0.0",
+    "_form_factor": "mobile",
+    "en home": {
+      "runs": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "lcp_ms": 1125,
+      "cls": 0,
+      "tbt_ms": 37,
+      "transfer_kb": 109.4,
+      "performance_min": 100,
+      "cls_max": 0
+    },
+    "en work": {
+      "runs": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "lcp_ms": 1035,
+      "cls": 0,
+      "tbt_ms": 0,
+      "transfer_kb": 156.8,
+      "performance_min": 100,
+      "cls_max": 0
+    },
+    "en project": {
+      "runs": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "lcp_ms": 1185,
+      "cls": 0,
+      "tbt_ms": 0,
+      "transfer_kb": 43.7,
+      "performance_min": 100,
+      "cls_max": 0
+    },
+    "ko home": {
+      "runs": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "lcp_ms": 1035,
+      "cls": 0,
+      "tbt_ms": 0,
+      "transfer_kb": 109.7,
+      "performance_min": 80,
+      "cls_max": 0
+    }
+  }
+}

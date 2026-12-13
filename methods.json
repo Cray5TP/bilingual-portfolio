@@ -1,0 +1,31 @@
+{
+  "tidewater-dashboard": [
+    {
+      "t": {"en": "Fix the grid first", "ko": "격자부터 정해요"},
+      "d": {"en": "Three panels on a 12-column grid. The tide chart gets the widest panel because it is the number people check most.", "ko": "12열 격자에 패널 세 개를 놓아요. 사람들이 가장 자주 보는 값이 조수 그래프라서 가장 넓은 패널을 줘요."},
+      "menu": "", "code": ""
+    },
+    {
+      "t": {"en": "Draw the tide as bars plus one line", "ko": "조수는 막대와 선 하나로 그려요"},
+      "d": {"en": "Bars show hourly height, the gold line shows the forecast. Two encodings, never more.", "ko": "막대는 시간별 높이, 금색 선은 예측값이에요. 인코딩은 두 가지만 쓰고 더 늘리지 않아요."},
+      "menu": "", "code": "height = base + amp * sin(hour / 3.2)"
+    },
+    {
+      "t": {"en": "Test from across the room", "ko": "방 반대편에서 확인해요"},
+      "d": {"en": "Print at A3, stand three metres back, and check that the donut and the table still read.", "ko": "A3로 뽑아 3미터 떨어져서, 도넛 그래프와 표가 여전히 읽히는지 봐요."},
+      "menu": "", "code": ""
+    }
+  ],
+  "almanac-cover": [
+    {
+      "t": {"en": "One shape, sixteen states", "ko": "도형 하나, 상태 열여섯"},
+      "d": {"en": "Each moon is a disc minus a second disc shifted sideways. The shift is the only variable.", "ko": "달 하나는 원에서, 옆으로 옮긴 두 번째 원을 뺀 모양이에요. 바뀌는 값은 옮긴 거리 하나뿐이에요."},
+      "menu": "", "code": ""
+    },
+    {
+      "t": {"en": "Reuse the grid inside", "ko": "속지에도 같은 격자를 써요"},
+      "d": {"en": "The spreads keep the same spacing so the book feels like one object from jacket to last page.", "ko": "속지도 같은 간격을 지켜서, 표지부터 마지막 쪽까지 한 물건처럼 느껴지게 했어요."},
+      "menu": "", "code": ""
+    }
+  ]
+}

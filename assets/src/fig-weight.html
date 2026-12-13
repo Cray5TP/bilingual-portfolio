@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.frame{width:640px;height:400px;padding:26px 30px}
+h3{font:600 17px Inter;margin:0 0 4px}.sub{font:400 12.5px Inter;color:var(--text-secondary);margin-bottom:22px}
+.row{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:center;margin-bottom:11px;font:500 12px 'JetBrains Mono';color:var(--text-secondary)}
+.track{height:26px;display:flex;border-radius:4px;overflow:hidden;background:var(--surface-2)}
+.track i{display:block;height:100%}.lab{font:400 11px 'JetBrains Mono';color:var(--text-primary);margin-top:4px}
+.leg{display:flex;gap:18px;margin-top:6px;font:400 11.5px 'JetBrains Mono';color:var(--text-secondary)}.leg span{display:flex;align-items:center;gap:6px}.leg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+</style></head><body><div class="frame"><h3>First-view weight per page</h3><div class="sub" id="s"></div><div id="c"></div><div class="leg"><span><i style="background:#338ced"></i>images (WebP)</span><span><i style="background:#00a888"></i>HTML+CSS+JS (raw)</span></div></div>
+<script>/*DATA*/
+const W=DATA.weight,mx=Math.max(...Object.values(W).map(x=>x.total_kb));
+document.getElementById('s').textContent='what a visitor downloads for each page, in KB, before gzip';
+let h='';for(const [p,x] of Object.entries(W)){const t=x.total_kb-x.images_kb;h+=`<div class="row"><span>${p}</span><div><div class="track" style="width:${x.total_kb/mx*100}%"><i style="background:#338ced;width:${x.images_kb/x.total_kb*100}%"></i><i style="background:#00a888;width:${t/x.total_kb*100}%"></i></div><div class="lab">${x.total_kb} KB · ${x.requests} requests</div></div></div>`}
+document.getElementById('c').innerHTML=h;
+</script></body></html>
