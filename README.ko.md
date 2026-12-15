@@ -28,6 +28,12 @@
 
 <p align="center"><img src="assets/toggle.gif" alt="작업 목록을 거르고, 영어에서 한국어로 갔다가 다시 돌아오는 모습" width="88%"></p>
 
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+
+왼쪽은 직접 쓰는 `items.json` 데이터예요(한국어 문구는 ...로 줄였어요). 오른쪽은 `python build.py`가 이 데이터로 만든 영어·한국어 페이지예요. `python analysis/before_after.py`로 다시 만들어요.
+
 ## 🤔 왜 만들었나요
 
 포트폴리오 빌더는 대개 프레임워크, 테마, 빌드 도구를 요구하고, 두 번째 언어는 뒷전이에요. 이 도구는 파이썬 파일 하나, JSON 파일 둘, 스타일시트 하나예요. `i18n.json`의 첫 언어가 기본 언어로 사이트 루트에 놓이고, 나머지 언어는 `/ko/`, `/ja/`처럼 자기 폴더를 가져요. 같은 페이지가 같은 주소 구조로 있고, `hreflang`, 사이트맵, 머리글의 언어 전환 버튼이 함께 만들어져요.

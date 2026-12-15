@@ -28,6 +28,12 @@
 
 <p align="center"><img src="assets/toggle.gif" alt="Filtering the work grid, then switching from English to Korean and back" width="88%"></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+Left: the plain `items.json` data you write (Korean text elided). Right: the English and Korean pages `python build.py` generates from it. Regenerate with `python analysis/before_after.py`.
+
 ## 🤔 Why
 
 Most portfolio builders want a framework, a theme and a build chain, and most of them make a second language an afterthought. This one is a single Python file, two JSON files and a stylesheet. The first language in `i18n.json` is the default and lives at the site root; every other language gets its own folder (`/ko/`, `/ja/`, ...), the same page at the same address, with `hreflang`, a sitemap and a toggle in the header.
