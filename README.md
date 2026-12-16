@@ -28,6 +28,10 @@
 
 <p align="center"><img src="assets/toggle.gif" alt="Filtering the work grid, then switching from English to Korean and back" width="88%"></p>
 
+## 🌱 New here?
+
+A portfolio is a web page that shows your work to clients or employers. If you work in two languages, keeping two versions of every page up to date is a chore. Here you write your projects once in a plain data file, run one command, and get a complete website with an English and a Korean version and a language button. It is for designers, developers and artists who want a fast, simple site on free GitHub hosting. The headline "100" is a score from Google's Lighthouse checker, which grades a page from 0 to 100 on speed, accessibility, good practices and search-friendliness, so 100 means no problem was found in any of the four.
+
 ## Before → After
 
 <p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
@@ -69,6 +73,8 @@ One machine, one day: 2026-12-14, Windows 11, AMD64 desktop (Family 25 Model 97)
 - **5.1 s** median to build all 24 pages from cold (range 4.4 to 6.4 s over 5 runs). Nearly all of it is image conversion to WebP: in one warm process, 2.3 s for images and 0.03 s for writing the 24 HTML pages.
 - **Two layout shifts found and fixed by measuring.** The first run scored CLS 0.333 on the tall poster page and 0.082 on the work grid. Causes: a `width:auto` image with no reserved height, and a filter bar that appeared only after the script ran. The numbers above are after the fix.
 
+**How to read the numbers:** Lighthouse scores run from 0 to 100; 90 and above is considered good and 100 is the top. Page weight (KB) and build time (seconds) are better when lower: 108 KB for a first view is tiny (many pages are several MB), and 5.1 s to build 24 pages is quick. LCP is how long until the biggest thing on screen appears: under 2.5 s is good, and 1.04 to 1.19 s is well inside that. CLS is how much the page jumps around while loading: 0.1 or less is good, 0 is perfect, and the early 0.333 was bad before the fix.
+
 <table><tr>
 <td width="50%"><img src="assets/fig-lighthouse.png" alt="Fig. 1 Lighthouse scores"><br><sub><b>Fig. 1</b> Lighthouse scores, 4 pages × 4 categories, all 100 (median of 3).</sub></td>
 <td width="50%"><img src="assets/fig-weight.png" alt="Fig. 2 first-view weight"><br><sub><b>Fig. 2</b> First-view weight: 108 KB home, 155 KB work grid, 43 KB project page (EN).</sub></td>
@@ -99,6 +105,29 @@ One machine, one day: 2026-12-14, Windows 11, AMD64 desktop (Family 25 Model 97)
 - One machine, one day, three runs per page. One Korean home run scored 80 and the cause is unknown.
 - Fonts are the system stack (Pretendard, Apple SD Gothic Neo and Malgun Gothic for Korean), so it looks a little different on each OS.
 - I did not run the GitHub Actions workflow; it follows the official Pages actions but is untested here.
+
+## 📖 Words used here
+
+- **Portfolio:** a page or site that shows examples of your work.
+- **Static site:** a website made of ready-made files, with no server program running behind it. It is cheap, fast and safe, and GitHub Pages can host it for free.
+- **GitHub Pages / GitHub Actions workflow:** GitHub's free hosting for static sites, and the automatic job (`pages.yml`) that tests, builds and publishes the site when you push changes.
+- **JSON:** a plain text file of data in a tidy format. Here it holds your projects and all the words on the site.
+- **i18n:** short for "internationalization", meaning a site that supports several languages. `i18n.json` holds the text for each language.
+- **`hreflang` / sitemap / canonical URL:** hints to search engines. `hreflang` says "this page also exists in Korean", a sitemap lists all pages, and a canonical URL names the main address of a page.
+- **Open Graph card / JSON-LD:** extra information in a page. The card is the preview picture and title shown when you share a link; JSON-LD describes the page to search engines in a data format.
+- **Lighthouse:** a free checker built into Chrome that grades a page's speed, accessibility, best practices and SEO.
+- **SEO:** search engine optimization, making a page easy for Google and others to find and understand.
+- **Accessibility:** whether people with disabilities, for example with screen readers, can use the page.
+- **Mobile preset / throttling:** a Lighthouse setting that pretends to be a phone on a slower network.
+- **LCP (Largest Contentful Paint):** the time until the biggest visible item has appeared.
+- **CLS (Cumulative Layout Shift):** how much things jump around while the page loads. Lower is better.
+- **WebP / thumbnail:** WebP is a picture format with smaller files than JPEG or PNG; a thumbnail is a small copy of a picture.
+- **KB / ms / s:** kilobyte (a small unit of file size), millisecond (a thousandth of a second), second.
+- **Median / cold run:** the middle value of several runs; a cold run starts with nothing cached, so it is the slow case.
+- **Request / TLS / HTTP/2 / gzip / CDN:** a request is one file fetched by the browser. The rest are web speed and safety features that a real host adds (encryption, faster transfer, compression, servers around the world), which the local test server did not have.
+- **Template / `base_path`:** a template is a repo you copy as your starting point; `base_path` is the folder name in the site's address when it lives at `username.github.io/repo-name`.
+- **pip / pytest / Pillow:** pip installs Python packages, pytest runs the tests and Pillow handles pictures.
+- **MIT:** a licence that lets you use and change the code freely.
 
 ## ⭐ If this helped
 
