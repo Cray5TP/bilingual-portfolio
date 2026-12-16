@@ -15,11 +15,18 @@ from pathlib import Path
 import matplotlib
 from PIL import Image, ImageDraw, ImageFont
 
+KO = "--ko" in sys.argv  # Korean twin: python analysis/before_after.py --ko -> before-after.ko.png
 W, PAD, PH = 1600, 40, 620  # canvas width, padding, panel image height
 BG, PANEL, FG, DIM = (24, 24, 27), (39, 39, 42), (244, 244, 245), (161, 161, 170)
 
 
 def _font(size, bold=False):
+    if KO:  # Hangul-capable system font (Windows: Malgun Gothic)
+        for n in ("malgunbd.ttf" if bold else "malgun.ttf", "NanumGothic.ttf", "NotoSansCJK-Regular.ttc"):
+            try:
+                return ImageFont.truetype(n, size)
+            except OSError:
+                pass
     name = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
     return ImageFont.truetype(str(Path(matplotlib.get_data_path()) / "fonts" / "ttf" / name), size)
 
@@ -46,13 +53,13 @@ def compose(before, after, cap_before, cap_after, out):
     ph = max(im.height for im in ims) + 24
     canvas = Image.new("RGB", (W, PAD + 70 + ph + 120), BG)
     d = ImageDraw.Draw(canvas)
-    for k, (im, label, cap, col) in enumerate(zip(ims, ("Before", "After"), (cap_before, cap_after),
+    for k, (im, label, cap, col) in enumerate(zip(ims, (("이전", "이후") if KO else ("Before", "After")), (cap_before, cap_after),
                                                   ((239, 120, 70), (52, 211, 153)))):
         x = PAD + k * (pw + PAD)
         d.text((x, PAD), label, font=_font(34, True), fill=col)
         d.rounded_rectangle((x, PAD + 70, x + pw, PAD + 70 + ph), 12, fill=PANEL)
         canvas.paste(im, (x + (pw - im.width) // 2, PAD + 70 + (ph - im.height) // 2))
-        d.multiline_text((x, PAD + 70 + ph + 18), "\n".join(textwrap.wrap(cap, 62)), font=_font(19), fill=DIM, spacing=6)
+        d.multiline_text((x, PAD + 70 + ph + 18), "\n".join(textwrap.wrap(cap, 44 if KO else 62)), font=_font(19), fill=DIM, spacing=6)
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     canvas.save(out)
 
@@ -85,6 +92,6 @@ mono = ImageFont.truetype(str(Path(matplotlib.get_data_path()) / "fonts" / "ttf"
 for i, line in enumerate(lines):
     d.text((14, 12 + i * 28), re.sub(r"[^\x00-\x7f]+", "...", line)[:74], font=mono, fill=(220, 220, 224))
 compose(src, grid(shots, cols=1, w=760, h=330),
-        "Input: items.json (+ i18n.json, site.json), plain data with an en and a ko text per field",
-        "Output of python build.py: the English page (top) and the Korean page (bottom), same data",
-        ROOT / "assets" / "before-after.png")
+        "입력: items.json (+ i18n.json, site.json). 필드마다 en과 ko 글이 들어 있는 단순한 데이터예요" if KO else "Input: items.json (+ i18n.json, site.json), plain data with an en and a ko text per field",
+        "python build.py의 결과: 영어 페이지(위)와 한국어 페이지(아래), 같은 데이터예요" if KO else "Output of python build.py: the English page (top) and the Korean page (bottom), same data",
+        ROOT / "assets" / ("before-after.ko.png" if KO else "before-after.png"))

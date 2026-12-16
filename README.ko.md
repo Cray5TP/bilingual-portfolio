@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="JSON 파일 하나를 넣으면 이중 언어 포트폴리오가 나와요. 홈페이지 Lighthouse 100, 실측." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="JSON 파일 하나를 넣으면 이중 언어 포트폴리오가 나와요. 홈페이지 Lighthouse 100, 실측." width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-191919?style=flat-square" alt="MIT"></a>
@@ -21,7 +21,7 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-동작-방식">⚙️ 동작 방식</a> · <a href="#%EF%B8%8F-한계">⚠️ 한계</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/screenshot.png" alt="만들어진 홈 화면: 영어(/)와 한국어(/ko/)를 나란히" width="100%"></p>
+<p align="center"><img src="assets/screenshot.ko.png" alt="만들어진 홈 화면: 영어(/)와 한국어(/ko/)를 나란히" width="100%"></p>
 
 > [!NOTE]
 > 이 저장소의 인물, 프로젝트, 그림은 모두 가상이에요. 그림은 `tools/make_samples.py`가 도형만으로 그렸고 사진은 없어요. 본인 것으로 바꿔 쓰세요.
@@ -30,7 +30,7 @@
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="전후 비교" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="전후 비교" width="100%"></p>
 
 왼쪽은 직접 쓰는 `items.json` 데이터예요(한국어 문구는 ...로 줄였어요). 오른쪽은 `python build.py`가 이 데이터로 만든 영어·한국어 페이지예요. `python analysis/before_after.py`로 다시 만들어요.
 
@@ -70,11 +70,11 @@ GitHub 프로젝트 페이지로 올릴 때는 `site.json`의 `base_path`를 `/�
 - **재다가 레이아웃 흔들림 두 개를 찾아 고쳤어요.** 처음엔 긴 포스터 페이지가 CLS 0.333, 작업 목록이 0.082였어요. 원인은 높이를 잡지 않은 `width:auto` 이미지와, 스크립트가 돈 뒤에야 나타나는 필터 줄이었어요. 위 숫자는 고친 뒤 값이에요.
 
 <table><tr>
-<td width="50%"><img src="assets/fig-lighthouse.png" alt="그림 1 Lighthouse 점수"><br><sub><b>그림 1</b> Lighthouse 점수, 4페이지 × 4항목 모두 100(3회 중앙값).</sub></td>
-<td width="50%"><img src="assets/fig-weight.png" alt="그림 2 첫 화면 전송량"><br><sub><b>그림 2</b> 첫 화면 전송량: 홈 108 KB, 작업 목록 155 KB, 프로젝트 페이지 43 KB(영어).</sub></td>
+<td width="50%"><img src="assets/fig-lighthouse.ko.png" alt="그림 1 Lighthouse 점수"><br><sub><b>그림 1</b> Lighthouse 점수, 4페이지 × 4항목 모두 100(3회 중앙값).</sub></td>
+<td width="50%"><img src="assets/fig-weight.ko.png" alt="그림 2 첫 화면 전송량"><br><sub><b>그림 2</b> 첫 화면 전송량: 홈 108 KB, 작업 목록 155 KB, 프로젝트 페이지 43 KB(영어).</sub></td>
 </tr><tr>
-<td><img src="assets/fig-build.png" alt="그림 3 빌드 시간"><br><sub><b>그림 3</b> 24페이지 빌드 시간, 처음부터 5회, 중앙값 5.07초.</sub></td>
-<td><img src="assets/fig-lcp.png" alt="그림 4 Largest Contentful Paint"><br><sub><b>그림 4</b> 모바일 제한 모의 환경에서 LCP 1.04~1.19초, CLS 0.</sub></td>
+<td><img src="assets/fig-build.ko.png" alt="그림 3 빌드 시간"><br><sub><b>그림 3</b> 24페이지 빌드 시간, 처음부터 5회, 중앙값 5.07초.</sub></td>
+<td><img src="assets/fig-lcp.ko.png" alt="그림 4 Largest Contentful Paint"><br><sub><b>그림 4</b> 모바일 제한 모의 환경에서 LCP 1.04~1.19초, CLS 0.</sub></td>
 </tr></table>
 
 ## ⚙️ 동작 방식
